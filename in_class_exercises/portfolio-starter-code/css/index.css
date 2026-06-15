@@ -1,0 +1,62 @@
+/* Add your CSS here to style the photography portfolio*/
+
+/* Go here to get fonts: https://fonts.google.com/*/
+/* Select a font, and copy it's @import statement. Paste at the top of this file.*/
+
+/* Flexbox cheat sheet: https://flexbox.malven.co/*/
+
+@import url('https://fonts.googleapis.com/css2?family=Intel+One+Mono:ital,wght@0,300..700;1,300..700&family=Science+Gothic:wght@100..900&display=swap');
+
+h1 {
+    font-family: "Science Gothic";
+    text-align: center;
+    font-size:3em;
+    margin-bottom: 0;
+}
+
+h2 {
+    font-family: "Intel One Mono";
+    text-align: center;
+    margin-top: 0;
+    color: grey;
+    font-size: 2em;
+}
+
+nav {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    font-family: "Science Gothic";
+    height: 100px;
+    align-items: center;
+    border-top: 5px solid black;
+    border-bottom: 5px solid black;
+
+
+}
+
+nav a {
+    text-decoration: none;
+    color: grey;
+    font-size: 25px;
+}
+
+nav a:hover {
+    font-weight: 500;
+    color: black;
+}
+
+img {
+    max-width: 275px;
+    border: 2px solid black;
+}
+
+#img-container {
+    margin-top: 3px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 3px;
+    max-height: 1500px;
+    align-content: center;
+}
